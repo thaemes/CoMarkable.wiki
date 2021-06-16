@@ -6,5 +6,5 @@ Linux re-edits the time stamp after you write events to the wacom buffer... This
 Seemingly any wacom events from the struct are not useful for identification. 
 
 Other options:
-* Add another device
+* Add another device [python-evdev](https://python-evdev.readthedocs.io/en/latest/tutorial.html#create-uinput-device-with-capabilities-of-another-device)
 * Write remarkable strokes to the current file instead of to the wacom buffer.
