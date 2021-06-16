@@ -1,0 +1,10 @@
+Welcome to the CoMarkable wiki!
+
+# Avoiding infinite-loop events
+Linux re-edits the time stamp after you write events to the wacom buffer... This means `evtime` is not useful as an identifier of local vs. remote strokes.
+
+Seemingly any wacom events from the struct are not useful for identification. 
+
+Other options:
+* Add another device
+* Write remarkable strokes to the current file instead of to the wacom buffer.
