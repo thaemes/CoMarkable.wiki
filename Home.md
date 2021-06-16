@@ -7,4 +7,4 @@ Seemingly any wacom events from the struct are not useful for identification.
 
 Other options:
 * Add another device [python-evdev](https://python-evdev.readthedocs.io/en/latest/tutorial.html#create-uinput-device-with-capabilities-of-another-device)
-* Write remarkable strokes to the current file instead of to the wacom buffer.
+* Write remarkable strokes to the current file instead of to the wacom buffer. [drawj2d](https://sourceforge.net/p/drawj2d/wiki/reMarkable/)
