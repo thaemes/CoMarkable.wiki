@@ -1,5 +1,11 @@
 Welcome to the CoMarkable wiki!
 
+# Update 23 June: Pen hover detection ideas
+* Buffer incoming events.
+* While emptying buffer we do not send events out.
+* When a hover event is detected we stop writing out the buffer and 'open the floor' for local input to be sent out.  
+
+
 # Update 16th June: Avoiding infinite-loop events
 Linux re-edits the time stamp after you write events to the wacom buffer... This means `evtime` is not useful as an identifier of local vs. remote strokes.
 
