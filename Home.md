@@ -3,7 +3,8 @@ Welcome to the CoMarkable wiki!
 # Update 23 June: Pen hover detection ideas
 * Buffer incoming events.
 * While emptying buffer we do not send events out.
-* When a hover event is detected we stop writing out the buffer and 'open the floor' for local input to be sent out.  
+* When a hover event is detected we stop writing out the buffer and 'open the floor' for local input to be sent out.
+* All of this requires one NON-blocking program running.
 
 
 # Update 16th June: Avoiding infinite-loop events
