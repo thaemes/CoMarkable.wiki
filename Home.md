@@ -1,5 +1,11 @@
 Welcome to the CoMarkable wiki!
 
+# Update 2 October
+* Drop hover events, they are being sent (h)over but they might be useless
+* Test with an external wacom tablet to see what happens with the interface (1. connect tablet via OTG 2. check that /dev/input/event3 exists 3. test what happens with the UI, if it works or not 4. profit)
+* If the wacom tablet works, find a way to get uinput running on the remarkable. If it doesn't... :(
+
+
 # Update 23 June: Pen hover detection ideas
 * Buffer incoming events.
 * While emptying buffer we do not send events out.
